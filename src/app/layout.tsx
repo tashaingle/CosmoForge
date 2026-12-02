@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { AuthProvider } from "@/components/auth/AuthProvider";
 import { EphemerisProvider } from "@/components/ephemeris/EphemerisProvider";
 import "./globals.css";
+import { SiteAnalytics } from "./vercel-analytics";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -53,6 +54,7 @@ export default function RootLayout({
         <AuthProvider>
           <EphemerisProvider>{children}</EphemerisProvider>
         </AuthProvider>
+        <SiteAnalytics />
       </body>
     </html>
   );
